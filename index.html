@@ -4,12 +4,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Max Geddes — AI Consultant &amp; Builder</title>
-  <meta name="description" content="Max Geddes — AI Consultant at NAB. LLM-powered enterprise solutions, applied machine learning projects, and case studies." />
+  <meta name="description" content="Max Geddes — AI Consultant at NAB. LLM-powered enterprise solutions, applied machine learning projects, and VFL football with the Sydney Swans." />
   <meta name="color-scheme" content="light dark" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="styles/reset.css" />
   <link rel="stylesheet" href="styles/main.css" />
@@ -21,17 +21,18 @@
 
   <header class="site-header" data-reveal-root>
     <div class="wrap site-header__inner">
-      <a class="site-header__mark" href="#top">MG</a>
+      <a class="site-header__mark" href="#top">Max Geddes</a>
       <nav class="site-header__nav" aria-label="Primary">
-        <a href="#experience">Experience</a>
-        <a href="#work">Case Studies</a>
-        <a href="#skills">Skills</a>
-        <a href="#education">Education</a>
-        <a href="#contact">Contact</a>
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="career.html">Career</a>
+        <a href="projects.html">Projects</a>
+        <a href="afl.html">AFL</a>
       </nav>
-      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle color theme" aria-pressed="false">
-        <span class="theme-toggle__icon" aria-hidden="true"></span>
-      </button>
+      <div class="header-right">
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle color theme" aria-pressed="false">
+          <span class="theme-toggle__icon" aria-hidden="true"></span>
+        </button>
+      </div>
     </div>
   </header>
 
@@ -39,8 +40,9 @@
 
     <!-- HERO -->
     <section id="top" class="hero">
+      <div class="hero__glow" aria-hidden="true"></div>
       <div class="wrap hero__inner">
-        <p class="hero__eyebrow reveal" data-reveal>Max Geddes</p>
+        <p class="hero__eyebrow eyebrow reveal" data-reveal>Max Geddes / Sydney, Australia</p>
         <h1 class="hero__title">
           <span class="reveal" data-reveal>AI Consultant,</span>
           <span class="reveal" data-reveal>builder of</span>
@@ -49,265 +51,74 @@
         <p class="hero__lede reveal" data-reveal>
           I design and ship LLM-powered systems for regulated enterprise environments — currently
           leading agentic workflow &amp; Claude deployment at <span class="nowrap">National Australia Bank</span>.
+          Off the clock, I play VFL football for the <span class="nowrap">Sydney Swans</span>.
         </p>
         <div class="hero__actions reveal" data-reveal>
-          <a class="btn btn--primary" href="#work">See the work</a>
+          <a class="btn btn--primary" href="career.html">See my career</a>
           <a class="btn btn--ghost" href="assets/resume/Max-Geddes-Resume.pdf" download>Download résumé</a>
         </div>
       </div>
-      <div class="hero__scroll-cue" aria-hidden="true">
-        <span></span>
-      </div>
     </section>
 
-    <!-- EXPERIENCE -->
-    <section id="experience" class="experience">
+    <!-- DESTINATIONS -->
+    <section class="destinations">
       <div class="wrap">
-        <h2 class="section-heading reveal" data-reveal><span class="section-heading__num">01</span> Experience</h2>
+        <div class="destinations__grid">
+          <a class="dest-card reveal" data-reveal href="career.html">
+            <span class="dest-card__num">01 / Career</span>
+            <span>
+              <span class="dest-card__title">Career &amp; experience</span>
+              <span class="dest-card__desc">AI consulting at NAB, agentic workflows, Claude enterprise deployment, skills &amp; education.</span>
+            </span>
+            <span class="dest-card__arrow">Explore
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </a>
 
-        <ol class="timeline">
-          <li class="timeline__item reveal" data-reveal>
-            <div class="timeline__meta">
-              <span class="timeline__dates">Feb 2026 — Present</span>
-            </div>
-            <div class="timeline__body">
-              <h3>AI Consultant <span class="timeline__org">— National Australia Bank</span></h3>
-              <p>
-                Design and deliver LLM-powered solutions for finance and legal teams using prompt
-                engineering and agentic workflows. Leading the enterprise-wide deployment of Claude
-                (Cowork) across NAB, embedding AI into existing workflows inside a regulated banking
-                environment.
-              </p>
-              <p>
-                Serve as a trusted AI subject-matter expert to senior leaders — presented at NAB's AI
-                leadership residential to exceptional feedback, earning an invitation to advise the
-                Group Executive. Develop and communicate NAB's AI adoption strategy, advising
-                stakeholders on tooling, governance, and implementation, and build org-wide AI
-                capability through training for mixed-literacy audiences.
-              </p>
-              <ul class="tag-list">
-                <li>Agentic workflows</li>
-                <li>Prompt engineering</li>
-                <li>AI governance</li>
-                <li>Claude enterprise deployment</li>
-              </ul>
-            </div>
-          </li>
+          <a class="dest-card reveal" data-reveal href="projects.html">
+            <span class="dest-card__num">02 / Projects</span>
+            <span>
+              <span class="dest-card__title">Applied ML projects</span>
+              <span class="dest-card__desc">Case studies — energy forecasting, eye-tracking gameplay, and classic search algorithms.</span>
+            </span>
+            <span class="dest-card__arrow">Explore
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </a>
 
-          <li class="timeline__item reveal" data-reveal>
-            <div class="timeline__meta">
-              <span class="timeline__dates">2021 — Present</span>
-            </div>
-            <div class="timeline__body">
-              <h3>VFL Player <span class="timeline__org">— Sydney Swans</span></h3>
-              <p>
-                Trained and performed consistently at a professional level in a high-performance
-                environment. Mentored younger players entering the program and upheld leadership
-                standards on and off the field.
-              </p>
-            </div>
-          </li>
+          <a class="dest-card reveal" data-reveal href="afl.html">
+            <span class="dest-card__num">03 / AFL</span>
+            <span>
+              <span class="dest-card__title">Life on the field</span>
+              <span class="dest-card__desc">VFL football for the Sydney Swans — best moments, match reports, and the Academy years.</span>
+            </span>
+            <span class="dest-card__arrow">Explore
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </a>
 
-          <li class="timeline__item reveal" data-reveal>
-            <div class="timeline__meta">
-              <span class="timeline__dates">2019 — 2021</span>
-            </div>
-            <div class="timeline__body">
-              <h3>AFL Coach <span class="timeline__org">— Sydney Swans Academy</span></h3>
-              <p>
-                Applied professional playing experience to coach junior athletes in an elite academy
-                environment.
-              </p>
-            </div>
-          </li>
-
-          <li class="timeline__item reveal" data-reveal>
-            <div class="timeline__meta">
-              <span class="timeline__dates">2022 — 2023</span>
-            </div>
-            <div class="timeline__body">
-              <h3>Office Space Host <span class="timeline__org">— Christie Spaces, Sydney</span></h3>
-              <p>Built and maintained client relationships in a fast-paced professional services environment.</p>
-            </div>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- CASE STUDIES -->
-    <section id="work" class="work">
-      <div class="wrap">
-        <h2 class="section-heading reveal" data-reveal><span class="section-heading__num">02</span> Case Studies</h2>
-        <p class="section-intro reveal" data-reveal>
-          A selection of applied ML projects — from research benchmarking to real-time signal
-          processing — showing how I move from problem to working system.
-        </p>
-
-        <article class="case-study reveal" data-reveal>
-          <div class="case-study__index">01</div>
-          <div class="case-study__content">
-            <h3>Predicting Building Energy Consumption Using AI</h3>
-            <p class="case-study__year">2024 · Team lead</p>
-
-            <div class="case-study__block">
-              <h4>Problem</h4>
-              <p>
-                Accurately forecasting building-level energy consumption is a hard, high-value
-                problem for grid planning and sustainability reporting, but naïve models struggle
-                with the scale and noise of real-world US energy datasets.
-              </p>
-            </div>
-            <div class="case-study__block">
-              <h4>Approach</h4>
-              <p>
-                Benchmarked Transformer, MLP, SVM, and XGBoost architectures against each other on
-                large-scale energy consumption data. Improved model accuracy through systematic data
-                augmentation and by enriching structured features with DistilBERT text embeddings
-                pulled from unstructured metadata. Project-managed a team of four, leading the data
-                pre-processing pipeline.
-              </p>
-            </div>
-            <div class="case-study__block">
-              <h4>Result</h4>
-              <p>
-                Delivered a written research paper documenting the benchmark findings, plus a working
-                Flask web app that serves live predictions from the best-performing model.
-              </p>
-            </div>
-
-            <ul class="tag-list">
-              <li>Python</li>
-              <li>TensorFlow / Keras</li>
-              <li>Scikit-learn</li>
-              <li>DistilBERT</li>
-              <li>Flask</li>
-            </ul>
-            <p class="case-study__link-note">Code link coming soon.</p>
-          </div>
-        </article>
-
-        <article class="case-study reveal" data-reveal>
-          <div class="case-study__index">02</div>
-          <div class="case-study__content">
-            <h3>Eye Tracking Gameplay</h3>
-            <p class="case-study__year">2023</p>
-
-            <div class="case-study__block">
-              <h4>Problem</h4>
-              <p>
-                Explore whether raw electromagnetic eye-movement signals could be turned into a
-                usable, real-time game control input — a signal-processing and classification
-                problem under tight latency constraints.
-              </p>
-            </div>
-            <div class="case-study__block">
-              <h4>Approach</h4>
-              <p>
-                Built an ML classifier that translates live eye-movement signal streams into
-                directional game input, wired up to control Subway Surfers in real time.
-              </p>
-            </div>
-            <div class="case-study__block">
-              <h4>Result</h4>
-              <p>
-                A working real-time control loop — proof that noisy biosignal data can be
-                classified fast enough to feel responsive as an input device.
-              </p>
-            </div>
-
-            <ul class="tag-list">
-              <li>Python</li>
-              <li>Scikit-learn</li>
-            </ul>
-            <p class="case-study__link-note">Code link coming soon.</p>
-          </div>
-        </article>
-
-        <article class="case-study case-study--compact reveal" data-reveal>
-          <div class="case-study__index">03</div>
-          <div class="case-study__content">
-            <h3>Search Algorithms</h3>
-            <p class="case-study__year">2023</p>
-            <p>
-              Implemented and compared fundamental AI search algorithms — DFS, BFS, IDS, and A* —
-              across a range of problem contexts in Python, examining trade-offs in completeness,
-              optimality, and time/space complexity.
-            </p>
-            <ul class="tag-list">
-              <li>Python</li>
-              <li>Search &amp; pathfinding</li>
-            </ul>
-            <p class="case-study__link-note">Code link coming soon.</p>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- SKILLS -->
-    <section id="skills" class="skills">
-      <div class="wrap">
-        <h2 class="section-heading reveal" data-reveal><span class="section-heading__num">03</span> Skills</h2>
-
-        <div class="skills__grid">
-          <div class="skills__group reveal" data-reveal>
-            <h3>Languages</h3>
-            <ul class="pill-list">
-              <li>Python</li>
-              <li>SQL</li>
-              <li>Java</li>
-              <li>C</li>
-              <li>R</li>
-            </ul>
-          </div>
-          <div class="skills__group reveal" data-reveal>
-            <h3>AI / ML</h3>
-            <ul class="pill-list">
-              <li>Claude API</li>
-              <li>Prompt engineering</li>
-              <li>Agentic workflows</li>
-              <li>Scikit-learn</li>
-              <li>TensorFlow / Keras</li>
-              <li>Pandas</li>
-              <li>NumPy</li>
-            </ul>
-          </div>
-          <div class="skills__group reveal" data-reveal>
-            <h3>Tools</h3>
-            <ul class="pill-list">
-              <li>Git</li>
-              <li>Bitbucket</li>
-              <li>Jira</li>
-              <li>Streamlit</li>
-              <li>LaTeX</li>
-              <li>Microsoft Office Suite</li>
-            </ul>
-          </div>
+          <a class="dest-card reveal" data-reveal href="mailto:maxgeddes26@gmail.com">
+            <span class="dest-card__num">04 / Contact</span>
+            <span>
+              <span class="dest-card__title">Get in touch</span>
+              <span class="dest-card__desc">Open to conversations on AI strategy, applied ML, and enterprise deployment.</span>
+            </span>
+            <span class="dest-card__arrow">Email me
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </a>
         </div>
       </div>
     </section>
 
-    <!-- EDUCATION -->
-    <section id="education" class="education">
-      <div class="wrap">
-        <h2 class="section-heading reveal" data-reveal><span class="section-heading__num">04</span> Education</h2>
-        <div class="education__card reveal" data-reveal>
-          <div class="education__meta">
-            <span class="timeline__dates">2020 — 2024</span>
-          </div>
-          <div>
-            <h3>Bachelor of Science, University of Sydney</h3>
-            <p>Majored in Computer Science and Data Science.</p>
-            <ul class="tag-list">
-              <li>Artificial Intelligence</li>
-              <li>Machine Learning</li>
-              <li>Data Structures &amp; Algorithms</li>
-              <li>Discrete Optimisation</li>
-              <li>Cryptography</li>
-            </ul>
-          </div>
-        </div>
+    <div class="wrap">
+      <div class="back-to-top">
+        <a class="back-to-top__btn" href="#top">
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 13V3M4 7l4-4 4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Back to top
+        </a>
       </div>
-    </section>
+    </div>
 
   </main>
 
@@ -323,6 +134,12 @@
         <a class="footer__link" href="https://www.linkedin.com/in/maxgeddes" target="_blank" rel="noopener noreferrer">LinkedIn</a>
         <a class="footer__link" href="assets/resume/Max-Geddes-Resume.pdf" download>Résumé (PDF)</a>
       </div>
+      <nav class="footer__nav" aria-label="Footer">
+        <a href="index.html">Home</a>
+        <a href="career.html">Career</a>
+        <a href="projects.html">Projects</a>
+        <a href="afl.html">AFL</a>
+      </nav>
       <p class="footer__meta">© <span id="year"></span> Max Geddes. Built with vanilla HTML, CSS &amp; JS.</p>
     </div>
   </footer>
